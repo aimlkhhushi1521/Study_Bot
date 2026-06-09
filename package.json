@@ -1,0 +1,23 @@
+{
+  "name": "llm_ta3_2026",
+  "version": "1.0.0",
+  "description": "A complete, production-ready Personal AI Agent built with Python, LangChain, and the ReAct framework. Features intelligent reasoning, memory, tool usage, and a modern chat interface.",
+  "main": "three_js.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aimlkhhushi1521/LLM_TA3_2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aimlkhhushi1521/LLM_TA3_2026/issues"
+  },
+  "homepage": "https://github.com/aimlkhhushi1521/LLM_TA3_2026#readme",
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}
